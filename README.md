@@ -1,2 +1,2 @@
-# MAL-Wrapper
+# MAL-Wrapped
 MyAnimeList Wrapped
